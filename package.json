@@ -1,0 +1,13 @@
+{
+  "name": "messenger-hub-24x7",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.3.0",
+    "pino": "^9.6.0"
+  }
+}
