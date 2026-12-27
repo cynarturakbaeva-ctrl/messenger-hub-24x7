@@ -4,3 +4,10 @@ data/
 *.session
 *.jsonl
 *.tar.gz
+watch_self_hub.py
+.self_seen.json
+_wa_sync_auth/
+wa_private_history.json
+sync_private_wa.mjs
+__pycache__/
+package-lock.json
